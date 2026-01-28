@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário elaborado</title>
+</head>
+<body>
+    <center><h1>Formulário</h1></center>
+    <hr>
+    <br>
+    <fieldset>
+        <h3>Dados Pessoais</h3>
+        </center>
+        <form action="" method="">
+        <p>
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" placeholder="Insira seu nome" required />
+        </p>
+        <p>
+        <label for="endereço">Endereço</label>
+        <input type="text" id="nome" placeholder="Informe seu endereço" required />
+        </p>
+        <p>
+        <label for="cidade">Cidade</label>
+        <input type="text" id="nome" placeholder="Informe sua cidade" required />
+        </p>
+        <p>
+            <label for="estado">Estado</label>
+            <select id="estado">
+                <option>São Paulo</option>
+                <option>Brasília</option>
+                <option>Rio de Janeiro</option>
+            </select>
+        </p>
+        <p>
+    </fieldset>
+    <p>
+    <fieldset>
+        <h3>Dados Profissionais</h3>
+        </center>
+        </p>
+        <p>
+            <legend>Natureza do Cargo</legend>
+            <input type="radio" id="geren" name="genero" />
+            <label for="geren">Gerência</label>
+            <input type="radio" id="finan" name="genero" />
+            <label for="geren">Financeiro</label>
+            <input type="radio" id="recep" name="genero" />
+            <label for="geren">Recepção</label>
+            <input type="radio" id="admn" name="genero" />
+            <label for="geren">Administrativo</label>
+            <input type="radio" id="jurid" name="genero" />
+            <label for="geren">Jurídico</label>
+        </p>
+        <p>
+        <legend>Área de interesse</legend>
+            <input type="checkbox" id="comp" />
+            <label for="comp">Computação</label>
+            <input type="checkbox" id="bio" />
+            <label for="bio">Biologia</label>
+            <input type="checkbox" id="meio" />
+            <label for="meio">Meio Ambiente</label>
+            <input type="checkbox" id="eng" />
+            <label for="eng">Engenharia</label>
+            <input type="checkbox" id="his" />
+            <label for="his">História</label>
+        </p>
+        <p>
+            <label for="curriculo">Mini curriculo</label>
+            <textarea id="curriculo"></textarea>
+    </fieldset>
+    </p>
+    <p>
+    <input type="reset" value="Limpar Form" />
+            <button onclick="enviar()">Enviar</button>
+        <script>
+            function enviar(){
+                alert("Dados enviados com sucesso!")
+            }
+            </script>
+</body>
+</html>

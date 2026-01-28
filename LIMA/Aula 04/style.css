@@ -1,0 +1,39 @@
+body{
+    background: url(fundo.jpg) no-repeat; /*Imagem de fundo sem repetir */
+    background-size: cover; /*Espaço ocupado na tela */
+    margin:0;
+    padding:0;
+    color:white
+}
+header {
+    background-color:rgb(165, 63, 42);
+    color: white;
+    padding: 10px 0;
+    text-align:center;
+}
+
+header h1{
+    margin:0;
+}
+nav ul {
+    list-style: nome;
+    padding: 0;
+}
+
+nav ul a{
+    color:white;
+    text-decoration: none;
+}
+
+nav ul li {
+    display:inline;
+    margin:0 10px;
+}
+
+.banner{
+    background: url(banner.jpg) no-repeat;
+    background-size: cover;
+    padding: 100px 0;
+    text-align: center;
+    color: white;
+}

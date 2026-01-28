@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 03</title>
+</head>
+<body>
+    <center><h1>Lanchonete da Biboz</h1></center>
+    <hr>
+    <br>
+    <h3>Monte seu lanche</h3>
+    </center>
+    <form action="" method="">
+        <p>
+        <label for="nome">Nome Completo</label>
+        <input type="text" id="nome" placeholder="Insira seu nome" required />
+        </p>
+        <p>
+            <label for="datanasc">Data de Nascimento</label>
+            <input id="datanasc" type="date" />
+        </p>
+        <p>
+            <label for="indica">Você nos indicaria ?</label>
+            <input id="indica" type="number" min="1" max="5" />
+        </p>
+        <p>
+            <label for="email">E-mail</label>
+            <input id="email" type="email" placeholder="Insira seu email" required />
+        </p>
+        <p>
+            <label for="cor">Cor favorita</label>
+            <input id="cor" type="color" />
+        </p>
+        <p>
+            <label for="volume">Em qual volume você ouve música (0 a 100)</label>
+            <input id="volume" type="range" min="0" max="100"
+            value="50" oninput="valorVolume.textContent = this.value" />
+            <span id="valorVolume">50</span>
+
+            <style>
+                #volume {
+
+                    accent-color: red;
+                }
+            </style>
+        </p>
+        <fieldset>
+            <legend>Gênero</legend>
+            <input type="radio" id="masc" name="genero" />
+            <label for="nasc">Masculino</label>
+            <input type="radio" id="fem" name="genero" />
+            <label for="nasc">Feminino</label>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Monte seu lanche</legend>
+            <input type="checkbox" id="salada" />
+            <label for="Salada">Salada</label>
+            <input type="checkbox" id="hamb" />
+            <label for="harb">Hamburger</label>
+            <input type="checkbox" id="tom" />
+            <label for="tom">Tomate</label>
+            <input type="checkbox" id="tom" />
+            <label for="cat">Catupiry</label>
+            <input type="checkbox" id="tom" />
+            <label for="ceb">Cebola</label>
+            <input type="checkbox" id="tom" />
+            <label for="ched">Cheddar</label>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Bebidas</legend>
+            <input id="refri" type="radio" name="bebidas" />
+            <img src = "" width="200" height="150">
+        </fieldset>
+        <p>
+        </p>
+            <label for="cidade">Informe a cidade</label>
+            <select id="cidade">
+                <option>Jaguariúna</option>
+                <option>Amparo</option>
+                <option>Bragança</option>
+                <option>Itapira</option>
+                <option>Pedreira</option>
+            </select>
+        </p>
+        <p>
+            <input type="reset" value="Limpar Form" />
+            <button onclick="enviar()">Enviar</button>
+        <script>
+            function enviar(){
+                alert("Dados enviados com sucesso!")
+            }
+            </script>
+</body>
+</html>

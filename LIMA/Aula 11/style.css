@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    background-color: #ffe4b5;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    width: 100%;
+    height: 10vh;
+    background-color: #fffff0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+header i {
+    color: #000000;
+    display: none !important;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+header ul li {
+    color: #000000;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+header ul li:hover {
+    color: #555555;
+}
+
+.container {
+    display: flex;
+}
+
+nav {
+    width: 200px;
+    height: 90vh;
+    background-color: #fffff0;
+    border-top: 1px solid #f0f0f0;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    width: 100%;
+    padding: 15px;
+    color: #000000;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+nav ul li:hover {
+    background-color: #fdf5e6;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    background-color: #fffaf0;
+}
+
+main .box {
+    width: 200px;
+    height: 250px;
+    background-color: #fdf5e6;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.box img {
+    width: 100%;
+    height: auto;
+    max-height: 70%;
+    object-fit: cover;
+        border-radius: 10px 10px 0 0;
+    border: 1px solid #000000;
+}
+
+.box .info {
+    padding: 10px;
+    text-align: center;
+    color: #000000;
+    font-size: 0.9rem;
+}
+
+.box button {
+    width: 80%;
+    margin: 0 auto 10px;
+    background-color: #fdf5e6;
+    color: #000000;
+    font-weight: bold;
+    border: 1px solid #ccc;
+    padding: 6px 0;
+    border-radius: 5px;
+    cursor: pointer;
+transition: background-color 0.3s ease;
+}
+
+.box button:hover {
+    background-color: #ffe4b5;
+}
+
+@media (max-width: 700px) {
+    header ul {
+    display: none;
+    }
+
+    header i {
+    display: block !important;
+    }
+
+.container nav {
+    position: absolute;
+    top: 0;
+    left: -200px;
+    height: 100vh;
+    transition: left 0.3s ease;
+    }
+}
+

@@ -1,0 +1,29 @@
+DROP DATABASE escola;
+CREATE DATABASE escola;
+
+USE DATABASE escola;
+
+CREATE TABLE professores (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(70),
+    email VARCHAR(100),
+    telefone VARCHAR(11)
+);
+CREATE TABLE disciplinas (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(70),
+    professor_id INT,
+    FOREIGN KEY (professor_id) REFERENCES professores(id)
+);
+CREATE TABLE turmas (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(70),
+    periodo VARCHAR(50)
+);
+CREATE TABLE turmas_disciplinas (
+    turma_id INT,
+    disciplina_id INT,
+    FOREIGN KEY (turma_id) REFERENCES turmas(id),
+    FOREIGN KEY (disciplina_id) REFERENCES disciplinas(id)
+);
+

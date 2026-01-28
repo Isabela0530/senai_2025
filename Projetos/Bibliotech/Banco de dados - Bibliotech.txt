@@ -1,0 +1,37 @@
+CREATE DATABASE bibliotech;
+
+USE bibliotech;
+
+CREATE TABLE livro(
+    	id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(50) NOT NULL,
+    descricao VARCHAR(150)
+);
+
+
+CREATE TABLE emprestimos(
+    	id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    livro_id INTEGER,
+    aluno VARCHAR(150),
+    quantidade INTEGER,
+    data DATETIME,
+    FOREIGN KEY (livro_id) REFERENCES livro(id)
+);
+
+CREATE TABLE aluno(
+    	rm INTEGER AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(50) NOT NULL,
+    serie VARCHAR(150)
+);
+
+
+CREATE TABLE multas(
+    	id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    livro_id INTEGER,
+    aluno_rm INTEGER,
+    aluno VARCHAR(150),
+    quantidade INTEGER,
+    data DATETIME,
+    FOREIGN KEY (livro_id) REFERENCES livro(id),
+    FOREIGN KEY (aluno_rm) REFERENCES aluno(rm)
+);

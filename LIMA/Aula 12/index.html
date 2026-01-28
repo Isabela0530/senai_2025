@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saúde em Dia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="saude_em_dia.jpg" alt="Logo Saúde em Dia" class="logo">
+    <h1>Saúde em Dia</h1>
+</header>
+
+
+<div class="relatorios-menu">
+    <button onclick="mostrarRelatorio('cliente')">Histórico de Compras</button>
+    <button onclick="mostrarRelatorio('maisVendidos')">Medicamentos Vendidos</button>
+    <button onclick="mostrarRelatorio('vendasDia')">Vendas por Dia</button>
+    <button onclick="mostrarRelatorio('porMedicamento')">Vendas por Medicamento</button>
+</div>
+
+<section>
+    <h2>Cadastrar Cliente</h2>
+    <form id="formCliente">
+        <label>Nome:</label>
+        <input type="text" id="nome">
+
+        <label>CPF:</label>
+        <input type="text" id="cpf">
+
+        <label>Telefone:</label>
+        <input type="text" id="telefone">
+
+        <label>Endereço:</label>
+        <input type="text" id="endereco">
+
+        <button type="submit">Salvar</button>
+    </form>
+</section>
+
+<section>
+    <h2>Clientes Cadastrados</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>CPF</th>
+                <th>Telefone</th>
+                <th>Endereço</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>João Silva</td>
+                <td>123.456.789-00</td>
+                <td>(11) 98765-4321</td>
+                <td>Rua das Flores, 123</td>
+            </tr>
+            <tr>
+                <td>Maria Oliveira</td>
+                <td>987.654.321-00</td>
+                <td>(21) 91234-5678</td>
+                <td>Avenida Central, 456</td>
+            </tr>
+            <tr>
+                <td>Carlos Souza</td>
+                <td>111.222.333-44</td>
+                <td>(31) 99876-5432</td>
+                <td>Rua das Palmeiras, 789</td>
+            </tr>
+            <tr>
+                <td>Ana Pereira</td>
+                <td>555.666.777-88</td>
+                <td>(41) 98765-1234</td>
+                <td>Praça da Liberdade, 321</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+
+<section>
+    <h2>Cadastrar Medicamento</h2>
+    <form id="formMedicamento">
+        <label>Nome:</label>
+        <input type="text" id="nomeMed">
+
+        <label>Fabricante:</label>
+        <input type="text" id="fabricante">
+
+        <label>Preço:</label>
+        <input type="number" id="preco">
+
+        <button type="submit">Salvar</button>
+    </form>
+</section>
+
+<section>
+    <h2>Registrar Venda</h2>
+    <form id="formVenda">
+        <label>Cliente:</label>
+        <select id="cliente"></select>
+
+        <label>Medicamento:</label>
+        <select id="medicamento"></select>
+
+        <label>Quantidade:</label>
+        <input type="number" id="quantidade">
+
+        <label>Data:</label>
+        <input type="date" id="data">
+
+        <button type="submit">Registrar</button>
+    </form>
+</section>
+
+<section id="relatorio-cliente" class="relatorio" style="display:none;">
+    <h2>Histórico de Compras de um Cliente</h2>
+    <label>Selecione o Cliente:</label>
+    <select id="clienteSelect"></select>
+    <button id="gerarCliente">Gerar Histórico</button>
+    <div id="resultadoCliente"></div>
+</section>
+
+<section id="relatorio-maisVendidos" class="relatorio" style="display:none;">
+    <h2>Medicamentos Mais Vendidos no Mês</h2>
+    <label>Selecione o mês:</label>
+    <input type="month" id="mesSelect">
+    <button id="gerarMes">Gerar Ranking</button>
+    <div id="resultadoMes"></div>
+</section>
+
+<section id="relatorio-vendasDia" class="relatorio" style="display:none;">
+    <h2>Total de Vendas por Dia</h2>
+    <label>Selecione o dia:</label>
+    <input type="date" id="diaSelect">
+    <button id="gerarDia">Gerar Total</button>
+    <div id="resultadoDia"></div>
+</section>
+
+<section id="relatorio-porMedicamento" class="relatorio" style="display:none;">
+    <h2>Vendas por Medicamento</h2>
+    <label>Selecione o medicamento:</label>
+    <select id="medSelect"></select>
+    <button id="gerarMed">Listar Vendas</button>
+    <div id="resultadoMed"></div>
+</section>
+
+<script src="script.js"></script>
+<script>
+
+
+</script>
+</body>
+</html>
